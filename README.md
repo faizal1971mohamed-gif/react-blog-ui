@@ -24,6 +24,3 @@ The posts in the JSON file are sample data.
 npm install
 npm run dev
 ```
-
-## Live demo
-https://faizal1971mohamed-gif.github.io/react-blog-ui/
